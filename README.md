@@ -9,7 +9,7 @@ I'm Akosua Serwah Brobbey, based in Accra, Ghana.
 - **MSc Applied Statistics**, University of Ghana (2024–2026)
 - **BSc Mathematical Sciences (Statistics & Mathematics)**, University of Ghana (2019–2023)
 
-I'm aiming for a role as a ** Data Analyst** in any sector, including banking and finance, real estate, manufacturing and production, research, monitoring & evaluation (MEL), and international development, where I can turn data into clear insights that support better and informed decisions.
+I'm aiming for a role as a **Data Analyst** in any sector, including banking and finance, real estate, manufacturing and production, research, monitoring & evaluation (MEL), and international development, where I can turn data into clear insights that support better and informed decisions.
 
 ## Skills
 
